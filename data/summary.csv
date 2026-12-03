@@ -1,32 +1,32 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-02
-total,All sources,,3413,179,409,5 sources
-source,EU Funding & Tenders,Multilateral,157,87,17,Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
-source,Grants.gov,US federal,1307,4,94,US federal grants; only those open to foreign or international applicants are kept
+run,Last refresh,,,,,2026-12-03
+total,All sources,,3475,188,410,5 sources
+source,EU Funding & Tenders,Multilateral,155,87,16,FAILED today; showing yesterday's listings. Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
+source,Grants.gov,US federal,1302,4,90,US federal grants; only those open to foreign or international applicants are kept
 source,Calendar (hand-kept),Programs,3,2,0,"Yearly programs with no feed, kept by hand in data/calendar.csv"
-source,fundsforNGOs,Aggregator,1910,75,280,Grant calls for NGOs worldwide (its newest 100 posts each day)
+source,fundsforNGOs,Aggregator,1979,84,286,Grant calls for NGOs worldwide (its newest 100 posts each day)
 source,Terra Viva Grants,Aggregator,36,11,18,"Funding News: open calls for agriculture, environment and natural resources in developing countries"
 score,Fit 5,,,5,,
 score,Fit 4,,,1,,
-score,Fit 3,,,16,,
-score,Fit 2,,,87,,
-score,Fit 1,,,70,,
-area,Ecological restoration & biodiversity,,,84,,
-area,General environment / climate,,,65,,
-area,Regenerative agriculture & rural livelihoods,,,32,,
-area,Water & watershed restoration,,,28,,
+score,Fit 3,,,15,,
+score,Fit 2,,,90,,
+score,Fit 1,,,77,,
+area,Ecological restoration & biodiversity,,,85,,
+area,General environment / climate,,,72,,
+area,Regenerative agriculture & rural livelihoods,,,33,,
+area,Water & watershed restoration,,,27,,
 area,Carbon & climate solutions,,,8,,
-set_aside,geography,,,,279,
+set_aside,geography,,,,281,
 set_aside,not a funding call,,,,55,
 set_aside,for individuals or events,,,,41,
 set_aside,not confirmed as an open call,,,,11,
 set_aside,for companies or start-ups,,,,8,
 set_aside,not open to nonprofits (Grants.gov applicant types),,,,6,
-set_aside,too small,,,,4,
 set_aside,call closed,,,,4,
+set_aside,too small,,,,3,
 set_aside,procurement,,,,1,
-new,New in the last 7 days,,,10,,
-archived,Closed or expired today,,,16,,moved to data/archive/
+new,New in the last 7 days,,,20,,
+archived,Closed or expired today,,,8,,moved to data/archive/
 calendar_check,Climate Transformation Fund — Nature & Decarbonization,,,,,Round closed; add next round's dates
 calendar_check,Women Entrepreneurs Award,,,,,Round closed; add next round's dates
 calendar_check,Species Conservation Grants,,,,,Round closed; add next round's dates
