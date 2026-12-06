@@ -1,10 +1,10 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-05
-total,All sources,,3510,187,413,5 sources
+run,Last refresh,,,,,2026-12-06
+total,All sources,,3507,187,413,5 sources
 source,EU Funding & Tenders,Multilateral,155,86,17,Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
-source,Grants.gov,US federal,1305,4,91,US federal grants; only those open to foreign or international applicants are kept
+source,Grants.gov,US federal,1304,4,91,US federal grants; only those open to foreign or international applicants are kept
 source,Calendar (hand-kept),Programs,3,2,0,"Yearly programs with no feed, kept by hand in data/calendar.csv"
-source,fundsforNGOs,Aggregator,2011,84,287,Grant calls for NGOs worldwide (its newest 100 posts each day)
+source,fundsforNGOs,Aggregator,2009,84,287,Grant calls for NGOs worldwide (its newest 100 posts each day)
 source,Terra Viva Grants,Aggregator,36,11,18,"Funding News: open calls for agriculture, environment and natural resources in developing countries"
 score,Fit 5,,,5,,
 score,Fit 4,,,2,,
@@ -26,7 +26,7 @@ set_aside,call closed,,,,4,
 set_aside,too small,,,,3,
 set_aside,procurement,,,,1,
 new,New in the last 7 days,,,17,,
-archived,Closed or expired today,,,5,,moved to data/archive/
+archived,Closed or expired today,,,0,,moved to data/archive/
 calendar_check,Climate Transformation Fund — Nature & Decarbonization,,,,,Round closed; add next round's dates
 calendar_check,Women Entrepreneurs Award,,,,,Round closed; add next round's dates
 calendar_check,Species Conservation Grants,,,,,Round closed; add next round's dates
