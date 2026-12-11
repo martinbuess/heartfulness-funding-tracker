@@ -1,32 +1,32 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-10
-total,All sources,,3607,186,409,5 sources
+run,Last refresh,,,,,2026-12-11
+total,All sources,,3676,186,426,5 sources
 source,EU Funding & Tenders,Multilateral,156,86,17,Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
-source,Grants.gov,US federal,1280,4,78,US federal grants; only those open to foreign or international applicants are kept
+source,Grants.gov,US federal,1283,4,79,US federal grants; only those open to foreign or international applicants are kept
 source,Calendar (hand-kept),Programs,3,2,0,"Yearly programs with no feed, kept by hand in data/calendar.csv"
-source,fundsforNGOs,Aggregator,2135,85,297,Grant calls for NGOs worldwide (its newest 100 posts each day)
-source,Terra Viva Grants,Aggregator,33,9,17,"Funding News: open calls for agriculture, environment and natural resources in developing countries"
+source,fundsforNGOs,Aggregator,2191,85,303,Grant calls for NGOs worldwide (its newest 100 posts each day)
+source,Terra Viva Grants,Aggregator,43,9,27,"Funding News: open calls for agriculture, environment and natural resources in developing countries"
 score,Fit 5,,,5,,
 score,Fit 4,,,4,,
 score,Fit 3,,,12,,
-score,Fit 2,,,89,,
-score,Fit 1,,,76,,
-area,Ecological restoration & biodiversity,,,85,,
-area,General environment / climate,,,72,,
+score,Fit 2,,,90,,
+score,Fit 1,,,75,,
+area,Ecological restoration & biodiversity,,,84,,
+area,General environment / climate,,,73,,
 area,Regenerative agriculture & rural livelihoods,,,32,,
 area,Water & watershed restoration,,,23,,
 area,Carbon & climate solutions,,,8,,
-set_aside,geography,,,,278,
-set_aside,not a funding call,,,,55,
-set_aside,for individuals or events,,,,42,
+set_aside,geography,,,,280,
+set_aside,not a funding call,,,,67,
+set_aside,for individuals or events,,,,45,
 set_aside,not confirmed as an open call,,,,11,
 set_aside,for companies or start-ups,,,,9,
 set_aside,not open to nonprofits (Grants.gov applicant types),,,,6,
 set_aside,call closed,,,,4,
 set_aside,too small,,,,3,
 set_aside,procurement,,,,1,
-new,New in the last 7 days,,,15,,
-archived,Closed or expired today,,,9,,moved to data/archive/
+new,New in the last 7 days,,,6,,
+archived,Closed or expired today,,,8,,moved to data/archive/
 calendar_check,Climate Transformation Fund — Nature & Decarbonization,,,,,Round closed; add next round's dates
 calendar_check,Women Entrepreneurs Award,,,,,Round closed; add next round's dates
 calendar_check,Species Conservation Grants,,,,,Round closed; add next round's dates
