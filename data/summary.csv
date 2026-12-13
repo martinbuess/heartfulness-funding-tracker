@@ -1,10 +1,10 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-12
-total,All sources,,3730,185,435,5 sources
+run,Last refresh,,,,,2026-12-13
+total,All sources,,3741,185,437,5 sources
 source,EU Funding & Tenders,Multilateral,155,86,17,Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
-source,Grants.gov,US federal,1285,4,78,US federal grants; only those open to foreign or international applicants are kept
+source,Grants.gov,US federal,1299,4,80,US federal grants; only those open to foreign or international applicants are kept
 source,Calendar (hand-kept),Programs,3,2,0,"Yearly programs with no feed, kept by hand in data/calendar.csv"
-source,fundsforNGOs,Aggregator,2244,84,313,Grant calls for NGOs worldwide (its newest 100 posts each day)
+source,fundsforNGOs,Aggregator,2241,84,313,Grant calls for NGOs worldwide (its newest 100 posts each day)
 source,Terra Viva Grants,Aggregator,43,9,27,"Funding News: open calls for agriculture, environment and natural resources in developing countries"
 score,Fit 5,,,5,,
 score,Fit 4,,,4,,
@@ -16,7 +16,7 @@ area,General environment / climate,,,72,,
 area,Regenerative agriculture & rural livelihoods,,,32,,
 area,Water & watershed restoration,,,23,,
 area,Carbon & climate solutions,,,8,,
-set_aside,geography,,,,287,
+set_aside,geography,,,,289,
 set_aside,not a funding call,,,,67,
 set_aside,for individuals or events,,,,46,
 set_aside,not confirmed as an open call,,,,12,
@@ -26,7 +26,7 @@ set_aside,call closed,,,,4,
 set_aside,too small,,,,3,
 set_aside,procurement,,,,1,
 new,New in the last 7 days,,,6,,
-archived,Closed or expired today,,,5,,moved to data/archive/
+archived,Closed or expired today,,,0,,moved to data/archive/
 calendar_check,Climate Transformation Fund — Nature & Decarbonization,,,,,Round closed; add next round's dates
 calendar_check,Women Entrepreneurs Award,,,,,Round closed; add next round's dates
 calendar_check,Species Conservation Grants,,,,,Round closed; add next round's dates
