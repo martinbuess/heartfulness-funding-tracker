@@ -1,7 +1,7 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-26
+run,Last refresh,,,,,2026-12-27
 total,All sources,,4029,201,476,5 sources
-source,EU Funding & Tenders,Multilateral,153,86,16,FAILED 3 days in a row; showing the last listings it gave. Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
+source,EU Funding & Tenders,Multilateral,153,86,16,Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
 source,Grants.gov,US federal,1307,5,84,US federal grants; only those open to foreign or international applicants are kept
 source,Calendar (hand-kept),Programs,2,1,0,"Yearly programs with no feed, kept by hand in data/calendar.csv"
 source,fundsforNGOs,Aggregator,2527,101,349,Grant calls for NGOs worldwide (its newest 100 posts each day)
@@ -44,4 +44,4 @@ calendar_check,Innovation funding calls,,,,,Round closed; add next round's dates
 calendar_check,Threatened-tree conservation calls,,,,,Round closed; add next round's dates
 calendar_check,HCLTech Grant (Water and Biodiversity categories),,,,,Add this round's dates
 leads,New leads today,,,0,,0 leads in the last year
-watch,Watched pages changed,,11,3,1,Tracker – Watched pages tab
+watch,Watched pages changed,,11,2,1,Tracker – Watched pages tab
