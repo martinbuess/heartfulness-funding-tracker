@@ -1,32 +1,32 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-31
-total,All sources,,4391,210,564,5 sources
-source,EU Funding & Tenders,Multilateral,153,86,16,Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
-source,Grants.gov,US federal,1308,5,84,US federal grants; only those open to foreign or international applicants are kept
+run,Last refresh,,,,,2027-01-01
+total,All sources,,4341,205,546,5 sources
+source,EU Funding & Tenders,Multilateral,152,85,16,Open and upcoming EU calls on FBH topics (India usually only as a consortium partner)
+source,Grants.gov,US federal,1297,5,77,US federal grants; only those open to foreign or international applicants are kept
 source,Calendar (hand-kept),Programs,2,1,0,"Yearly programs with no feed, kept by hand in data/calendar.csv"
-source,fundsforNGOs,Aggregator,2880,110,435,Grant calls for NGOs worldwide (its newest 100 posts each day)
-source,Terra Viva Grants,Aggregator,48,8,29,"Funding News: open calls for agriculture, environment and natural resources in developing countries"
+source,fundsforNGOs,Aggregator,2843,106,425,Grant calls for NGOs worldwide (its newest 100 posts each day)
+source,Terra Viva Grants,Aggregator,47,8,28,"Funding News: open calls for agriculture, environment and natural resources in developing countries"
 score,Fit 5,,,4,,
 score,Fit 4,,,2,,
 score,Fit 3,,,18,,
-score,Fit 2,,,100,,
-score,Fit 1,,,86,,
-area,Ecological restoration & biodiversity,,,87,,
-area,General environment / climate,,,84,,
-area,Regenerative agriculture & rural livelihoods,,,40,,
+score,Fit 2,,,99,,
+score,Fit 1,,,82,,
+area,Ecological restoration & biodiversity,,,86,,
+area,General environment / climate,,,82,,
+area,Regenerative agriculture & rural livelihoods,,,38,,
 area,Water & watershed restoration,,,26,,
 area,Carbon & climate solutions,,,9,,
-set_aside,geography,,,,331,
+set_aside,geography,,,,314,
 set_aside,not a funding call,,,,135,
 set_aside,for individuals or events,,,,51,
 set_aside,not confirmed as an open call,,,,19,
 set_aside,for companies or start-ups,,,,10,
 set_aside,not open to nonprofits (Grants.gov applicant types),,,,7,
-set_aside,too small,,,,6,
+set_aside,too small,,,,5,
 set_aside,call closed,,,,4,
 set_aside,procurement,,,,1,
 new,New in the last 7 days,,,11,,
-archived,Closed or expired today,,,5,,moved to data/archive/
+archived,Closed or expired today,,,23,,moved to data/archive/
 calendar_check,"Conservation, Food & Health Foundation grants",,,,,Round closed; add next round's dates
 calendar_check,Climate Transformation Fund — Nature & Decarbonization,,,,,Round closed; add next round's dates
 calendar_check,Women Entrepreneurs Award,,,,,Round closed; add next round's dates
